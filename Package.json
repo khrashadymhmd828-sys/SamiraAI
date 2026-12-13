@@ -1,0 +1,30 @@
+
+{
+  "name": "samira-ai",
+  "productName": "Samira AI",
+  "version": "1.0.0",
+  "description": "Samira AI - Offline Artificial Intelligence",
+  "author": "nightblack",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable nsis --publish never"
+  },
+  "build": {
+    "appId": "com.nightblack.samiraai",
+    "productName": "Samira AI",
+    "win": {
+      "icon": "icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}
+l
